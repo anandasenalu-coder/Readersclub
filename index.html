@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readers Club - PM SHRI KV ANDREWS GANJ</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #87CEFA; /* Light sky blue */
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header img {
+    width: 80px;
+    height: auto;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+/* Menu styling */
+.menu label {
+    background-color: #555;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s;
+}
+
+.menu label:hover {
+    background-color: #777;
+}
+
+/* Highlight selected menu */
+#radioIntro:checked ~ header .menu label[for="radioIntro"],
+#radioCoordinators:checked ~ header .menu label[for="radioCoordinators"],
+#radioActivities:checked ~ header .menu label[for="radioActivities"] {
+    background-color: #2196F3; /* Blue highlight */
+}
+
+/* Hide radio buttons */
+input[type="radio"] {
+    display: none;
+}
+
+/* Sections styling */
+.section-content {
+    display: none;
+    padding: 40px 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    line-height: 1.6;
+}
+
+/* Show selected section */
+#radioIntro:checked ~ .sections #intro,
+#radioCoordinators:checked ~ .sections #coordinators,
+#radioActivities:checked ~ .sections #activities {
+    display: block;
+}
+
+h2.section-title {
+    border-bottom: 2px solid #333;
+    padding-bottom: 5px;
+}
+
+ol, ul {
+    padding-left: 20px;
+}
+</style>
+</head>
+<body>
+
+<!-- Radio buttons for menu control -->
+<input type="radio" id="radioIntro" name="menu" checked>
+<input type="radio" id="radioCoordinators" name="menu">
+<input type="radio" id="radioActivities" name="menu">
+
+<header>
+    <div style="display: flex; align-items: center;">
+        <img src="Images/images.png" alt="School Logo">
+        <div style="margin-left: 15px;">
+            <h1>Readers Club</h1>
+            <h2 style="font-size: 18px;">PM SHRI KV ANDREWS GANJ — Shift 1</h2>
+        </div>
+    </div>
+
+    <div class="menu">
+        <label for="radioIntro">Intro</label>
+        <label for="radioCoordinators">Coordinators</label>
+        <label for="radioActivities">Activities</label>
+    </div>
+</header>
+
+<!-- Sections container -->
+<div class="sections">
+    <!-- Intro Section -->
+    <section id="intro" class="section-content">
+        <h2>Welcome to the Readers Club!</h2>
+        <p>
+        The Readers Club is an enriching and vibrant community designed to nurture the love of reading, storytelling, and critical thinking among students. In today’s fast-paced world, where screens and digital media dominate our lives, it is more important than ever to cultivate a habit of reading and meaningful engagement with literature. Our club provides a safe, inspiring, and collaborative space for students to explore the diverse world of books, exchange ideas, and develop their creativity. It is not just a place to read; it is a hub where imagination meets intellect, and learning is fun and interactive.
+        </p>
+        <p>
+        The primary goal of the Readers Club is to instill in every member a lifelong passion for reading and learning. By participating in various club activities, students develop essential skills such as comprehension, critical thinking, and analytical abilities. These skills are invaluable not only academically but also in personal development and social interactions. Reading allows students to broaden their horizons, understand different perspectives, and develop empathy by connecting with characters and stories from different cultures and backgrounds.
+        </p>
+        <p>
+        <strong>President/Captain:</strong> Yashashvi (8A)<br>
+        <strong>Vice President/VCaptain:</strong> Ananda Sen (7A)
+        </p>
+        <p>
+        The club encourages students to explore multiple genres of literature such as mystery, adventure, fantasy, biographies, poetry, and classic novels. Every member is motivated to present book reviews, share personal reflections, and recommend their favorite readings during meetings. Reading-related games, storytelling contests, poster-making, and literary quizzes are organized to keep the environment engaging and intellectually stimulating.
+        </p>
+        <p>
+        Through collaborative activities, the club fosters teamwork, leadership, and organizational skills. Members also contribute to maintaining the school library by helping in cataloging and organizing books, thereby gaining insight into library science and information management.
+        </p>
+        <p>
+        The Readers Club at PM SHRI KV Andrews Ganj takes pride in promoting literacy and creative expression among students. It serves as a bridge between the academic curriculum and the imaginative world of literature, helping students grow as thoughtful readers and responsible global citizens.
+        </p>
+    </section>
+
+    <!-- Coordinators Section -->
+    <section id="coordinators" class="section-content">
+        <h2 class="section-title">Coordinators</h2>
+        <ul>
+            <li>Mrs. Anshuka (I/C)</li>
+            <li>Ms. Mary Darlong</li>
+            <li>Mrs. Madhuri</li>
+        </ul>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="section-content">
+        <h2 class="section-title">Activities</h2>
+        <ol>
+            <li>Birthday Card Making</li>
+            <li>Rakhi Making</li>
+            <li>Waste to Best</li>
+            <li>Poster Making and Slogan Writing</li>
+            <li>Diya Decoration</li>
+        </ol>
+    </section>
+</div>
+
+</body>
+</html>
